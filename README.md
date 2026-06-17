@@ -144,10 +144,3 @@ Breast-Cancer-Diagnosis-Classification/
 * Model evaluation and comparison
 * Medical data classification
 
----
-
-## Author
-
-**Merna Ayman**
-
-Artificial Intelligence Student
